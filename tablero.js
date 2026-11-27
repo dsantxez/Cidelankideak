@@ -49,7 +49,7 @@ const ASSIGNEES = [
 
 const I18N = {
   es: {
-    navHome: 'Inicio', navBoard: 'Tablero',
+    navHome: 'Inicio', navBoard: 'Tablero', navLibrary: 'Biblioteca',
     boardTag: 'Estado de los temas',
     boardTitle: 'Temas con la dirección',
     boardSubtitle: 'Sigue en qué punto se encuentra cada asunto que el comité está tratando con la empresa.',
@@ -81,7 +81,7 @@ const I18N = {
     openVoting: 'Abrir votación', closeVoting: 'Cerrar votación',
   },
   eu: {
-    navHome: 'Hasiera', navBoard: 'Taula',
+    navHome: 'Hasiera', navBoard: 'Taula', navLibrary: 'Liburutegia',
     boardTag: 'Gaien egoera',
     boardTitle: 'Zuzendaritzarekiko gaiak',
     boardSubtitle: 'Jarraitu batzordeak enpresarekin lantzen ari den gai bakoitza zer egoeratan dagoen.',
@@ -113,7 +113,7 @@ const I18N = {
     openVoting: 'Bozketa ireki', closeVoting: 'Bozketa itxi',
   },
   en: {
-    navHome: 'Home', navBoard: 'Board',
+    navHome: 'Home', navBoard: 'Board', navLibrary: 'Library',
     boardTag: 'Status of matters',
     boardTitle: 'Matters with management',
     boardSubtitle: 'Track the stage of each matter the works council is discussing with the company.',
@@ -147,6 +147,7 @@ const I18N = {
 };
 
 const HOME_PAGE = { es: 'index.html', eu: 'eu.html', en: 'en.html' };
+const LIBRARY_PAGE = { es: 'biblioteca.html', eu: 'biblioteca-eu.html', en: 'biblioteca-en.html' };
 
 /* ── State ─────────────────────────────────────────── */
 let lang     = 'es';
@@ -416,6 +417,7 @@ function applyLang() {
   $$('[data-i18n-ph]').forEach(el => { el.placeholder = t(el.dataset.i18nPh); });
   $('#navHome').setAttribute('href', HOME_PAGE[lang]);
   $('#navHomeLink').setAttribute('href', HOME_PAGE[lang]);
+  $('#navLibraryLink').setAttribute('href', LIBRARY_PAGE[lang]);
 
   // Legend
   $('#catLegend').innerHTML = CATEGORIES.map(c =>

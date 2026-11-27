@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CideLankideak · Biblioteca</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Barlow+Condensed:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="library-page">
+
+  <!-- NAV -->
+  <nav>
+    <a class="nav-logo" href="index.html">Cide <span>Lankideak</span></a>
+    <img src="https://www.ela.eus/@@site-logo/logoa.png"
+         alt="ELA Sindikatua"
+         style="height:36px;width:auto;display:block;">
+    <img src="https://www.lab.eus/wp-content/uploads/2023/10/LogoaKabezera-02-02.jpg"
+         alt="LAB Sindikatua"
+         style="height:36px;width:auto;display:block;">
+
+    <ul class="nav-center">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="tablero.html?lang=es">Tablero</a></li>
+      <li><a href="biblioteca.html" class="active" aria-current="page">Biblioteca</a></li>
+    </ul>
+
+    <div class="lang-switcher">
+      <button class="lang-btn" aria-label="Seleccionar idioma">
+        <svg viewBox="0 0 24 24" stroke-width="1.4">
+          <circle cx="12" cy="12" r="10"/>
+          <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10A15.3 15.3 0 0 1 12 2z"/>
+        </svg>
+        ES
+      </button>
+      <div class="lang-dropdown">
+        <a href="biblioteca.html" class="active"><span class="flag">🇪🇸</span> ES</a>
+        <a href="biblioteca-eu.html"><span class="flag"><svg width="16" height="11" viewBox="0 0 16 11" style="vertical-align:middle;border-radius:1px"><rect width="16" height="11" fill="#D0021B"/><line x1="0" y1="0" x2="16" y2="11" stroke="#009A44" stroke-width="3"/><line x1="16" y1="0" x2="0" y2="11" stroke="#009A44" stroke-width="3"/><rect x="0" y="4" width="16" height="3" fill="white"/><rect x="6.5" y="0" width="3" height="11" fill="white"/></svg></span> EU</a>
+        <a href="biblioteca-en.html"><span class="flag">🇬🇧</span> EN</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- INTRO -->
+  <header class="lib-intro">
+    <span class="section-tag">Información útil</span>
+    <h1>Biblioteca</h1>
+    <p>Guías e información práctica para quienes trabajamos en CIDETEC. Iremos añadiendo contenidos poco a poco.</p>
+  </header>
+
+  <!-- ÍNDICE DE RECURSOS (añade aquí una tarjeta por cada recurso nuevo) -->
+  <div class="lib-index">
+    <a class="lib-card" href="#despidos">
+      <span class="lib-card-tag">Guía · Derechos</span>
+      <h2>¿Expediente o despido? Qué hacer, paso a paso</h2>
+      <p>Qué hacer si recibes una carta de expediente disciplinario o de despido: qué firmar, plazos clave y cómo puede terminar.</p>
+      <span class="lib-card-more">Ver guía →</span>
+    </a>
+    <div class="lib-card soon">
+      <p>Pronto, más contenidos.<br>¿Echas algo en falta? <a href="index.html#sugerencias">Cuéntanoslo</a>.</p>
+    </div>
+  </div>
+
+  <!-- RECURSO: EXPEDIENTE O DESPIDO -->
+  <article class="lib-resource" id="despidos">
+    <div class="inner">
+      <div class="lib-resource-head">
+        <span class="section-tag">Guía · Derechos</span>
+        <h2 class="description-title">¿Expediente o despido?<br>Qué hacer, paso a paso</h2>
+        <div class="lib-actions">
+          <a class="lib-btn" href="docs/infograma-despidos.pdf" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
+            Descargar PDF
+          </a>
+        </div>
+      </div>
+
+      <!-- Diagrama -->
+      <div class="flow" role="group" aria-label="Diagrama: qué hacer si recibes una carta de expediente o de despido">
+        <div class="flow-start">Recibes una carta de la empresa</div>
+        <div class="flow-vline" aria-hidden="true"></div>
+        <div class="flow-decision">¿Qué carta has recibido?</div>
+        <div class="flow-split" aria-hidden="true"></div>
+
+        <div class="flow-cols">
+          <div class="flow-col exp">
+            <div class="flow-col-label">Expediente</div>
+            <ol class="flow-steps">
+              <li class="flow-step"><strong>Carta de apertura de expediente</strong>Describe los hechos y la posible falta: leve, grave o muy grave.</li>
+              <li class="flow-step"><strong>Firma «Recibido: No conforme» y la fecha</strong>Firmar solo acredita que la has recibido. Nunca firmes «conforme» sin estar segur@.</li>
+              <li class="flow-step"><strong>Contacta con el comité</strong>Te ayudamos a preparar tu defensa. Guarda copia de todo lo que recibas y entregues.</li>
+              <li class="flow-step due"><strong>Alegaciones: 72 horas</strong>Presenta tu versión por escrito y quédate con una copia sellada o con acuse de recibo.</li>
+              <li class="flow-step"><strong>La empresa tipifica la falta en 3 días</strong>Leve, grave o muy grave. Si la sanción es el despido, sigue la columna «Despido».</li>
+            </ol>
+          </div>
+          <div class="flow-col dsp">
+            <div class="flow-col-label">Despido</div>
+            <ol class="flow-steps">
+              <li class="flow-step"><strong>Carta de despido</strong>Debe recoger los hechos que lo motivan y la fecha en que surte efecto.</li>
+              <li class="flow-step"><strong>Firma «Recibido: No conforme» y la fecha</strong>Haz lo mismo con el finiquito: así no renuncias a reclamar.</li>
+              <li class="flow-step"><strong>Contacta con el comité ese mismo día</strong>Revisamos contigo la carta y el finiquito y te orientamos hacia asesoría jurídica.</li>
+              <li class="flow-step due"><strong>Papeleta de conciliación: 20 días hábiles</strong>Es un plazo de caducidad: si se pasa, ya no se puede reclamar el despido.</li>
+              <li class="flow-step"><strong>Acto de conciliación</strong>Con acuerdo, termina aquí. Sin acuerdo, demanda ante el Juzgado de lo Social.</li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="flow-verdict-label">Sentencia<span>Si no hay acuerdo, el juzgado declara el despido:</span></div>
+        <ul class="flow-ends">
+          <li class="flow-end"><strong>Procedente</strong>Se confirma el despido. Disciplinario: sin indemnización. Objetivo: 20 días por año trabajado (máx. 12 mensualidades). Mantienes finiquito y paro.</li>
+          <li class="flow-end"><strong>Improcedente</strong>La empresa elige: readmitirte o indemnizarte con 33 días de salario por año trabajado (máx. 24 mensualidades), aparte del finiquito.</li>
+          <li class="flow-end"><strong>Nulo</strong>Readmisión obligatoria y pago de los salarios no cobrados. Si pides la nulidad, tienes que estar dispuesto/a a volver.</li>
+        </ul>
+
+        <div class="flow-notes">
+          <h3>A tener en cuenta:</h3>
+          <ul>
+            <li><strong>Paro:</strong> inscríbete en Lanbide y pide la prestación al SEPE en los 15 días hábiles siguientes al cese. También tras un despido disciplinario.</li>
+            <li><strong>Indemnización:</strong> calcúlala con la <a href="https://www.poderjudicial.es/cgpj/es/Servicios/Utilidades/Calculo-de-indemnizaciones-por-extincion-de-contrato-de-trabajo/?perfil=2" target="_blank" rel="noopener">calculadora del CGPJ</a> (poderjudicial.es).</li>
+            <li><strong>Acompañamiento:</strong> puedes pedir que una persona del comité esté presente cuando te entreguen la carta.</li>
+            <li><strong>No firmes</strong> acuerdos, bajas voluntarias ni finiquitos «conforme» sin estar segur@ o revisarlos antes con CIDELANKIDEAK.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Explicación detallada -->
+      <div class="lib-detail">
+        <section>
+          <h3>¿Qué tipos de despido hay?</h3>
+          <ul>
+            <li><strong>Disciplinario:</strong> la empresa lo basa en un incumplimiento grave y culpable del trabajador/a.</li>
+            <li><strong>Objetivo:</strong> por causas económicas, técnicas, organizativas o de producción, entre otras. Se indemniza con 20 días por año trabajado, con un máximo de 12 mensualidades.</li>
+            <li><strong>Colectivo (ERE):</strong> por las mismas causas, cuando afecta a un número mínimo de personas. Se negocia con la representación de la plantilla.</li>
+          </ul>
+          <p class="note">Que la empresa califique un despido de disciplinario no significa que sea procedente. Eso lo decide un juzgado.</p>
+        </section>
+
+        <section>
+          <h3>Si recibes una carta de apertura de expediente disciplinario</h3>
+          <ul>
+            <li>La carta expone los hechos y la posible falta: leve, grave o muy grave.</li>
+            <li>Tienes <strong>72 horas para presentar alegaciones</strong> por escrito. Guarda una copia sellada o con acuse de recibo.</li>
+            <li>La empresa tiene 3 días para tipificar la falta.</li>
+            <li>Antes de un despido disciplinario, la empresa debe darte la oportunidad real de defenderte. Si no lo hace, el despido puede declararse improcedente.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>Si recibes una carta de despido</h3>
+          <ul>
+            <li>Si no estás segur@, firma siempre <strong>«Recibido - No conforme»</strong> con la fecha, tanto en la carta como en el finiquito. Firmar solo acredita que la has recibido, no que estés de acuerdo.</li>
+            <li>No firmes acuerdos ni bajas voluntarias en ese momento: contacta con nosotros ese mismo día.</li>
+            <li>Tienes <strong>20 días hábiles</strong> para presentar la papeleta de conciliación. No cuentan sábados, domingos ni festivos. Es un plazo de caducidad: si se pasa, ya no se puede reclamar el despido.</li>
+            <li><strong>Paro:</strong> inscríbete en Lanbide y solicita la prestación al SEPE en los 15 días hábiles siguientes al cese. También tienes derecho tras un despido disciplinario.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>Cómo puede terminar</h3>
+          <ul>
+            <li><strong>Procedente:</strong> se confirma el despido. Cobras el finiquito y puedes pedir el paro.</li>
+            <li><strong>Improcedente:</strong> la empresa elige entre readmitirte o pagarte una indemnización de 33 días de salario por año trabajado, con un máximo de 24 mensualidades. Si tu antigüedad es anterior a febrero de 2012, ese periodo se calcula de forma distinta. Puedes calcular tu caso con la <a href="https://www.poderjudicial.es/cgpj/es/Servicios/Utilidades/Calculo-de-indemnizaciones-por-extincion-de-contrato-de-trabajo/?perfil=2" target="_blank" rel="noopener">calculadora del CGPJ</a>.</li>
+            <li><strong>Nulo:</strong> la readmisión es obligatoria y la empresa debe pagarte los salarios que no has cobrado desde el despido. Por eso, si reclamas la nulidad, tienes que estar dispuesto/a a volver a la empresa.</li>
+          </ul>
+        </section>
+      </div>
+
+      <p class="lib-disclaimer">Si tienes cualquier duda, escríbenos (<a href="mailto:cidelankideak@cidetec.es">cidelankideak@cidetec.es</a>).<br>Esta información es general y no sustituye el asesoramiento jurídico de cada caso.</p>
+    </div>
+  </article>
+
+  <!-- FOOTER -->
+  <footer id="contacto">
+    <span class="footer-logo">Cide <span>Lankideak</span></span>
+    <img src="https://www.ela.eus/eu/irudiak/logo_footer.gif/@@images/image"
+         alt="ELA Sindikatua"
+         style="height:32px;width:auto;display:block;opacity:0.75;">
+    <img src="https://www.lab.eus/wp-content/uploads/2025/01/labTxuri-01.png"
+         alt="LAB Sindikatua"
+         style="height:32px;width:auto;display:block;filter:brightness(0) invert(1);opacity:0.75;">
+    <span class="footer-copy">© 2026 · Todos los derechos reservados</span>
+  </footer>
+
+  <script src="nav.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

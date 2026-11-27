@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="eu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CideLankideak · Liburutegia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Barlow+Condensed:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="library-page">
+
+  <!-- NAV -->
+  <nav>
+    <a class="nav-logo" href="eu.html">Cide <span>Lankideak</span></a>
+    <img src="https://www.ela.eus/@@site-logo/logoa.png"
+         alt="ELA Sindikatua"
+         style="height:36px;width:auto;display:block;">
+    <img src="https://www.lab.eus/wp-content/uploads/2023/10/LogoaKabezera-02-02.jpg"
+         alt="LAB Sindikatua"
+         style="height:36px;width:auto;display:block;">
+
+    <ul class="nav-center">
+      <li><a href="eu.html">Hasiera</a></li>
+      <li><a href="tablero.html?lang=eu">Taula</a></li>
+      <li><a href="biblioteca-eu.html" class="active" aria-current="page">Liburutegia</a></li>
+    </ul>
+
+    <div class="lang-switcher">
+      <button class="lang-btn" aria-label="Hizkuntza aukeratu">
+        <svg viewBox="0 0 24 24" stroke-width="1.4">
+          <circle cx="12" cy="12" r="10"/>
+          <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10A15.3 15.3 0 0 1 12 2z"/>
+        </svg>
+        EU
+      </button>
+      <div class="lang-dropdown">
+        <a href="biblioteca.html"><span class="flag">🇪🇸</span> ES</a>
+        <a href="biblioteca-eu.html" class="active"><span class="flag"><svg width="16" height="11" viewBox="0 0 16 11" style="vertical-align:middle;border-radius:1px"><rect width="16" height="11" fill="#D0021B"/><line x1="0" y1="0" x2="16" y2="11" stroke="#009A44" stroke-width="3"/><line x1="16" y1="0" x2="0" y2="11" stroke="#009A44" stroke-width="3"/><rect x="0" y="4" width="16" height="3" fill="white"/><rect x="6.5" y="0" width="3" height="11" fill="white"/></svg></span> EU</a>
+        <a href="biblioteca-en.html"><span class="flag">🇬🇧</span> EN</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- INTRO -->
+  <header class="lib-intro">
+    <span class="section-tag">Informazio baliagarria</span>
+    <h1>Liburutegia</h1>
+    <p>CIDETECen lan egiten dugunontzako gidak eta informazio praktikoa. Edukiak pixkanaka gehituko ditugu.</p>
+  </header>
+
+  <!-- BALIABIDEEN AURKIBIDEA (gehitu txartel bat baliabide berri bakoitzeko) -->
+  <div class="lib-index">
+    <a class="lib-card" href="#kaleratzeak">
+      <span class="lib-card-tag">Gida · Eskubideak</span>
+      <h2>Espedientea ala kaleratzea? Zer egin, urratsez urrats</h2>
+      <p>Zer egin espediente diziplinario baten edo kaleratze baten gutuna jasotzen baduzu: zer sinatu, epe garrantzitsuak eta nola amai daitekeen.</p>
+      <span class="lib-card-more">Gida ikusi →</span>
+    </a>
+    <div class="lib-card soon">
+      <p>Laster, eduki gehiago.<br>Zerbait faltan botatzen duzu? <a href="eu.html#iradokizunak">Esaguzu</a>.</p>
+    </div>
+  </div>
+
+  <!-- BALIABIDEA: ESPEDIENTEA ALA KALERATZEA -->
+  <article class="lib-resource" id="kaleratzeak">
+    <div class="inner">
+      <div class="lib-resource-head">
+        <span class="section-tag">Gida · Eskubideak</span>
+        <h2 class="description-title">Espedientea ala kaleratzea?<br>Zer egin, urratsez urrats</h2>
+        <div class="lib-actions">
+          <a class="lib-btn" href="docs/infograma-despidos.pdf" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
+            PDFa jaitsi (gaztelaniaz)
+          </a>
+        </div>
+      </div>
+
+      <!-- Diagrama -->
+      <div class="flow" role="group" aria-label="Diagrama: zer egin espediente edo kaleratze gutun bat jasotzen baduzu">
+        <div class="flow-start">Enpresaren gutun bat jasotzen duzu</div>
+        <div class="flow-vline" aria-hidden="true"></div>
+        <div class="flow-decision">Zer gutun jaso duzu?</div>
+        <div class="flow-split" aria-hidden="true"></div>
+
+        <div class="flow-cols">
+          <div class="flow-col exp">
+            <div class="flow-col-label">Espedientea</div>
+            <ol class="flow-steps">
+              <li class="flow-step"><strong>Espedientea irekitzeko gutuna</strong>Gertaerak eta egon daitekeen hutsegitea deskribatzen ditu: arina, larria edo oso larria.</li>
+              <li class="flow-step"><strong>Sinatu «Recibido: No conforme» (jasoa, ez ados) eta data</strong>Sinatzeak jaso duzula baino ez du egiaztatzen. Ez sinatu inoiz «conforme» ziur egon gabe.</li>
+              <li class="flow-step"><strong>Jarri harremanetan batzordearekin</strong>Zure defentsa prestatzen lagunduko dizugu. Gorde jasotzen eta ematen duzun guztiaren kopia.</li>
+              <li class="flow-step due"><strong>Alegazioak: 72 ordu</strong>Aurkeztu zure bertsioa idatziz eta gorde zigilatutako kopia bat edo hartu-agiria.</li>
+              <li class="flow-step"><strong>Enpresak 3 egunean tipifikatzen du hutsegitea</strong>Arina, larria edo oso larria. Zigorra kaleratzea bada, jarraitu «Kaleratzea» zutabeari.</li>
+            </ol>
+          </div>
+          <div class="flow-col dsp">
+            <div class="flow-col-label">Kaleratzea</div>
+            <ol class="flow-steps">
+              <li class="flow-step"><strong>Kaleratze-gutuna</strong>Kaleratzearen arrazoi diren gertaerak eta noiztik den eraginkorra jaso behar ditu.</li>
+              <li class="flow-step"><strong>Sinatu «Recibido: No conforme» (jasoa, ez ados) eta data</strong>Gauza bera egin kitapenarekin (finiquito): horrela ez diozu erreklamatzeari uko egiten.</li>
+              <li class="flow-step"><strong>Jarri harremanetan batzordearekin egun berean</strong>Gutuna eta kitapena zurekin batera aztertu eta aholkularitza juridikora bideratuko zaitugu.</li>
+              <li class="flow-step due"><strong>Adiskidetze-papeleta: 20 egun baliodun</strong>Iraungitze-epea da: igarotzen bada, ezin da kaleratzea erreklamatu.</li>
+              <li class="flow-step"><strong>Adiskidetze-ekitaldia</strong>Akordioarekin, hemen amaitzen da. Akordiorik gabe, demanda Lan-arloko Epaitegian.</li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="flow-verdict-label">Epaia<span>Akordiorik ez badago, epaitegiak kaleratzea honela deklaratzen du:</span></div>
+        <ul class="flow-ends">
+          <li class="flow-end"><strong>Bidezkoa</strong>Kaleratzea berresten da. Diziplinarioa: kalte-ordainik gabe. Objektiboa: 20 egun lan egindako urte bakoitzeko (gehienez 12 hileko soldata). Kitapena eta langabezia-prestazioa mantentzen dituzu.</li>
+          <li class="flow-end"><strong>Bidegabea</strong>Enpresak aukeratzen du: zu berriro onartu edo kalte-ordaina ordaindu, lan egindako urte bakoitzeko 33 eguneko soldata (gehienez 24 hileko soldata), kitapenaz gain.</li>
+          <li class="flow-end"><strong>Deuseza</strong>Nahitaez berriro onartu behar zaitu eta kobratu gabeko soldatak ordaindu. Deuseztasuna eskatzen baduzu, itzultzeko prest egon behar duzu.</li>
+        </ul>
+
+        <div class="flow-notes">
+          <h3>Kontuan izan:</h3>
+          <ul>
+            <li><strong>Langabezia:</strong> eman izena Lanbiden eta eskatu prestazioa SEPEn lana utzi eta hurrengo 15 egun balioduneko epean. Baita kaleratze diziplinario baten ondoren ere.</li>
+            <li><strong>Kalte-ordaina:</strong> kalkulatu <a href="https://www.poderjudicial.es/cgpj/es/Servicios/Utilidades/Calculo-de-indemnizaciones-por-extincion-de-contrato-de-trabajo/?perfil=2" target="_blank" rel="noopener">CGPJren kalkulagailuarekin</a> (poderjudicial.es).</li>
+            <li><strong>Laguntza:</strong> gutuna ematen dizutenean batzordeko kide bat bertan egotea eska dezakezu.</li>
+            <li><strong>Ez sinatu</strong> akordiorik, borondatezko bajarik edo «conforme» kitapenik ziur egon gabe edo aurretik CIDELANKIDEAKekin berrikusi gabe.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Azalpen zehatza -->
+      <div class="lib-detail">
+        <section>
+          <h3>Zer kaleratze mota daude?</h3>
+          <ul>
+            <li><strong>Diziplinarioa:</strong> enpresak langilearen ez-betetze larri eta errudun batean oinarritzen du.</li>
+            <li><strong>Objektiboa:</strong> arrazoi ekonomiko, tekniko, antolakuntzako edo ekoizpenekoengatik, besteak beste. Lan egindako urte bakoitzeko 20 eguneko kalte-ordaina dagokio, gehienez 12 hileko soldata.</li>
+            <li><strong>Kolektiboa (EEE):</strong> arrazoi berengatik, gutxieneko pertsona kopuru bati eragiten dionean. Langileen ordezkaritzarekin negoziatzen da.</li>
+          </ul>
+          <p class="note">Enpresak kaleratzea diziplinariotzat jotzeak ez du esan nahi bidezkoa denik. Hori epaitegi batek erabakitzen du.</p>
+        </section>
+
+        <section>
+          <h3>Espediente diziplinarioa irekitzeko gutuna jasotzen baduzu</h3>
+          <ul>
+            <li>Gutunak gertaerak eta egon daitekeen hutsegitea azaltzen ditu: arina, larria edo oso larria.</li>
+            <li><strong>72 ordu dituzu alegazioak aurkezteko</strong> idatziz. Gorde zigilatutako kopia bat edo hartu-agiria.</li>
+            <li>Enpresak 3 egun ditu hutsegitea tipifikatzeko.</li>
+            <li>Kaleratze diziplinario baten aurretik, enpresak benetan defendatzeko aukera eman behar dizu. Ez badu egiten, kaleratzea bidegabetzat jo daiteke.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>Kaleratze-gutuna jasotzen baduzu</h3>
+          <ul>
+            <li>Ziur ez bazaude, sinatu beti <strong>«Recibido - No conforme»</strong> data jarrita, bai gutunean bai kitapenean. Sinatzeak jaso duzula baino ez du egiaztatzen, ez zaudela ados.</li>
+            <li>Ez sinatu akordiorik ezta borondatezko bajarik une horretan: jarri gurekin harremanetan egun berean.</li>
+            <li><strong>20 egun baliodun</strong> dituzu adiskidetze-papeleta aurkezteko. Larunbatak, igandeak eta jaiegunak ez dira kontatzen. Iraungitze-epea da: igarotzen bada, ezin da kaleratzea erreklamatu.</li>
+            <li><strong>Langabezia:</strong> eman izena Lanbiden eta eskatu prestazioa SEPEn lana utzi eta hurrengo 15 egun balioduneko epean. Kaleratze diziplinario baten ondoren ere baduzu eskubidea.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>Nola amai daiteke</h3>
+          <ul>
+            <li><strong>Bidezkoa:</strong> kaleratzea berresten da. Kitapena kobratzen duzu eta langabezia-prestazioa eska dezakezu.</li>
+            <li><strong>Bidegabea:</strong> enpresak aukeratzen du zu berriro onartu edo kalte-ordaina ordaindu: lan egindako urte bakoitzeko 33 eguneko soldata, gehienez 24 hileko soldata. Zure antzinatasuna 2012ko otsaila baino lehenagokoa bada, aldi hori beste modu batera kalkulatzen da. Zure kasua <a href="https://www.poderjudicial.es/cgpj/es/Servicios/Utilidades/Calculo-de-indemnizaciones-por-extincion-de-contrato-de-trabajo/?perfil=2" target="_blank" rel="noopener">CGPJren kalkulagailuarekin</a> kalkula dezakezu.</li>
+            <li><strong>Deuseza:</strong> berriro onartzea nahitaezkoa da eta enpresak kaleratzetik kobratu ez dituzun soldatak ordaindu behar dizkizu. Horregatik, deuseztasuna erreklamatzen baduzu, enpresara itzultzeko prest egon behar duzu.</li>
+          </ul>
+        </section>
+      </div>
+
+      <p class="lib-disclaimer">Edozein zalantza baduzu, idatz iezaguzu (<a href="mailto:cidelankideak@cidetec.es">cidelankideak@cidetec.es</a>).<br>Informazio hau orokorra da eta ez du kasu bakoitzeko aholkularitza juridikoa ordezten.</p>
+    </div>
+  </article>
+
+  <!-- FOOTER -->
+  <footer id="kontaktua">
+    <span class="footer-logo">Cide <span>Lankideak</span></span>
+    <img src="https://www.ela.eus/eu/irudiak/logo_footer.gif/@@images/image"
+         alt="ELA Sindikatua"
+         style="height:32px;width:auto;display:block;opacity:0.75;">
+    <img src="https://www.lab.eus/wp-content/uploads/2025/01/labTxuri-01.png"
+         alt="LAB Sindikatua"
+         style="height:32px;width:auto;display:block;filter:brightness(0) invert(1);opacity:0.75;">
+    <span class="footer-copy">© 2026 · Eskubide guztiak erreserbaturik</span>
+  </footer>
+
+  <script src="nav.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

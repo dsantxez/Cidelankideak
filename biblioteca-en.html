@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CideLankideak · Library</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Barlow+Condensed:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="library-page">
+
+  <!-- NAV -->
+  <nav>
+    <a class="nav-logo" href="en.html">Cide <span>Lankideak</span></a>
+    <img src="https://www.ela.eus/@@site-logo/logoa.png"
+         alt="ELA Sindikatua"
+         style="height:36px;width:auto;display:block;">
+    <img src="https://www.lab.eus/wp-content/uploads/2023/10/LogoaKabezera-02-02.jpg"
+         alt="LAB Sindikatua"
+         style="height:36px;width:auto;display:block;">
+
+    <ul class="nav-center">
+      <li><a href="en.html">Home</a></li>
+      <li><a href="tablero.html?lang=en">Board</a></li>
+      <li><a href="biblioteca-en.html" class="active" aria-current="page">Library</a></li>
+    </ul>
+
+    <div class="lang-switcher">
+      <button class="lang-btn" aria-label="Select language">
+        <svg viewBox="0 0 24 24" stroke-width="1.4">
+          <circle cx="12" cy="12" r="10"/>
+          <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10A15.3 15.3 0 0 1 12 2z"/>
+        </svg>
+        EN
+      </button>
+      <div class="lang-dropdown">
+        <a href="biblioteca.html"><span class="flag">🇪🇸</span> ES</a>
+        <a href="biblioteca-eu.html"><span class="flag"><svg width="16" height="11" viewBox="0 0 16 11" style="vertical-align:middle;border-radius:1px"><rect width="16" height="11" fill="#D0021B"/><line x1="0" y1="0" x2="16" y2="11" stroke="#009A44" stroke-width="3"/><line x1="16" y1="0" x2="0" y2="11" stroke="#009A44" stroke-width="3"/><rect x="0" y="4" width="16" height="3" fill="white"/><rect x="6.5" y="0" width="3" height="11" fill="white"/></svg></span> EU</a>
+        <a href="biblioteca-en.html" class="active"><span class="flag">🇬🇧</span> EN</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- INTRO -->
+  <header class="lib-intro">
+    <span class="section-tag">Useful information</span>
+    <h1>Library</h1>
+    <p>Guides and practical information for those of us who work at CIDETEC. We will keep adding content little by little.</p>
+  </header>
+
+  <!-- RESOURCE INDEX (add one card per new resource) -->
+  <div class="lib-index">
+    <a class="lib-card" href="#dismissals">
+      <span class="lib-card-tag">Guide · Rights</span>
+      <h2>Disciplinary proceedings or dismissal? What to do, step by step</h2>
+      <p>What to do if you receive a disciplinary proceedings letter or a dismissal letter: what to sign, key deadlines and how it can end.</p>
+      <span class="lib-card-more">View guide →</span>
+    </a>
+    <div class="lib-card soon">
+      <p>More content coming soon.<br>Missing something? <a href="en.html#suggestions">Let us know</a>.</p>
+    </div>
+  </div>
+
+  <!-- RESOURCE: PROCEEDINGS OR DISMISSAL -->
+  <article class="lib-resource" id="dismissals">
+    <div class="inner">
+      <div class="lib-resource-head">
+        <span class="section-tag">Guide · Rights</span>
+        <h2 class="description-title">Disciplinary proceedings or dismissal?<br>What to do, step by step</h2>
+        <div class="lib-actions">
+          <a class="lib-btn" href="docs/infograma-despidos.pdf" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
+            Download PDF (Spanish)
+          </a>
+        </div>
+      </div>
+
+      <!-- Diagram -->
+      <div class="flow" role="group" aria-label="Diagram: what to do if you receive a disciplinary proceedings or dismissal letter">
+        <div class="flow-start">You receive a letter from the company</div>
+        <div class="flow-vline" aria-hidden="true"></div>
+        <div class="flow-decision">Which letter did you receive?</div>
+        <div class="flow-split" aria-hidden="true"></div>
+
+        <div class="flow-cols">
+          <div class="flow-col exp">
+            <div class="flow-col-label">Disciplinary proceedings</div>
+            <ol class="flow-steps">
+              <li class="flow-step"><strong>Letter opening disciplinary proceedings</strong>Describes the facts and the possible offence: minor, serious or very serious.</li>
+              <li class="flow-step"><strong>Sign «Recibido: No conforme» (received, not in agreement) and the date</strong>Signing only proves you received it. Never sign «conforme» (agreed) unless you are sure.</li>
+              <li class="flow-step"><strong>Contact the committee</strong>We help you prepare your defence. Keep a copy of everything you receive and hand in.</li>
+              <li class="flow-step due"><strong>Statement of defence: 72 hours</strong>Submit your version in writing and keep a stamped copy or proof of receipt.</li>
+              <li class="flow-step"><strong>The company classifies the offence within 3 days</strong>Minor, serious or very serious. If the penalty is dismissal, follow the «Dismissal» column.</li>
+            </ol>
+          </div>
+          <div class="flow-col dsp">
+            <div class="flow-col-label">Dismissal</div>
+            <ol class="flow-steps">
+              <li class="flow-step"><strong>Dismissal letter</strong>It must state the facts behind it and the date it takes effect.</li>
+              <li class="flow-step"><strong>Sign «Recibido: No conforme» (received, not in agreement) and the date</strong>Do the same with the final settlement (finiquito): that way you don't waive your right to claim.</li>
+              <li class="flow-step"><strong>Contact the committee that same day</strong>We review the letter and the settlement with you and point you towards legal advice.</li>
+              <li class="flow-step due"><strong>Conciliation claim: 20 working days</strong>This is a strict time limit: once it passes, the dismissal can no longer be challenged.</li>
+              <li class="flow-step"><strong>Conciliation hearing</strong>If there is an agreement, it ends here. If not, file a claim at the Labour Court (Juzgado de lo Social).</li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="flow-verdict-label">Judgment<span>If there is no agreement, the court declares the dismissal:</span></div>
+        <ul class="flow-ends">
+          <li class="flow-end"><strong>Fair (procedente)</strong>The dismissal is upheld. Disciplinary: no compensation. Objective: 20 days per year worked (max. 12 months' pay). You keep your settlement and unemployment benefit.</li>
+          <li class="flow-end"><strong>Unfair (improcedente)</strong>The company chooses: take you back or pay 33 days' salary per year worked (max. 24 months' pay), on top of the settlement.</li>
+          <li class="flow-end"><strong>Void (nulo)</strong>Mandatory reinstatement and payment of the wages you missed. If you ask for the dismissal to be declared void, you must be willing to go back.</li>
+        </ul>
+
+        <div class="flow-notes">
+          <h3>Keep in mind:</h3>
+          <ul>
+            <li><strong>Unemployment:</strong> register with Lanbide and apply for benefit with SEPE within 15 working days of leaving. This also applies after a disciplinary dismissal.</li>
+            <li><strong>Compensation:</strong> work it out with the <a href="https://www.poderjudicial.es/cgpj/es/Servicios/Utilidades/Calculo-de-indemnizaciones-por-extincion-de-contrato-de-trabajo/?perfil=2" target="_blank" rel="noopener">CGPJ calculator</a> (poderjudicial.es).</li>
+            <li><strong>Support:</strong> you can ask for a committee member to be present when you are handed the letter.</li>
+            <li><strong>Do not sign</strong> agreements, voluntary resignations or settlements marked «conforme» unless you are sure, or until you have reviewed them with CIDELANKIDEAK.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Detailed explanation -->
+      <div class="lib-detail">
+        <section>
+          <h3>What types of dismissal are there?</h3>
+          <ul>
+            <li><strong>Disciplinary:</strong> the company bases it on a serious and culpable breach by the worker.</li>
+            <li><strong>Objective:</strong> for economic, technical, organisational or production reasons, among others. Compensation is 20 days per year worked, up to a maximum of 12 months' pay.</li>
+            <li><strong>Collective (ERE):</strong> for the same reasons, when it affects a minimum number of people. It is negotiated with the workers' representatives.</li>
+          </ul>
+          <p class="note">The company calling a dismissal disciplinary does not mean it is fair. That is for a court to decide.</p>
+        </section>
+
+        <section>
+          <h3>If you receive a letter opening disciplinary proceedings</h3>
+          <ul>
+            <li>The letter sets out the facts and the possible offence: minor, serious or very serious.</li>
+            <li>You have <strong>72 hours to submit your defence</strong> in writing. Keep a stamped copy or proof of receipt.</li>
+            <li>The company has 3 days to classify the offence.</li>
+            <li>Before a disciplinary dismissal, the company must give you a real chance to defend yourself. If it doesn't, the dismissal may be declared unfair.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>If you receive a dismissal letter</h3>
+          <ul>
+            <li>If you are not sure, always sign <strong>«Recibido - No conforme»</strong> with the date, on both the letter and the settlement. Signing only proves you received it, not that you agree.</li>
+            <li>Don't sign any agreement or voluntary resignation at that moment: contact us that same day.</li>
+            <li>You have <strong>20 working days</strong> to file the conciliation claim. Saturdays, Sundays and public holidays don't count. It is a strict time limit: once it passes, the dismissal can no longer be challenged.</li>
+            <li><strong>Unemployment:</strong> register with Lanbide and apply for benefit with SEPE within 15 working days of leaving. You are also entitled to it after a disciplinary dismissal.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>How it can end</h3>
+          <ul>
+            <li><strong>Fair:</strong> the dismissal is upheld. You receive your final settlement and can claim unemployment benefit.</li>
+            <li><strong>Unfair:</strong> the company chooses between taking you back or paying compensation of 33 days' salary per year worked, up to a maximum of 24 months' pay. If your length of service started before February 2012, that period is calculated differently. You can calculate your case with the <a href="https://www.poderjudicial.es/cgpj/es/Servicios/Utilidades/Calculo-de-indemnizaciones-por-extincion-de-contrato-de-trabajo/?perfil=2" target="_blank" rel="noopener">CGPJ calculator</a>.</li>
+            <li><strong>Void:</strong> reinstatement is mandatory and the company must pay the wages you have not received since the dismissal. That is why, if you claim the dismissal is void, you must be willing to return to the company.</li>
+          </ul>
+        </section>
+      </div>
+
+      <p class="lib-disclaimer">If you have any questions, write to us (<a href="mailto:cidelankideak@cidetec.es">cidelankideak@cidetec.es</a>).<br>This information is general and does not replace legal advice for each individual case.</p>
+    </div>
+  </article>
+
+  <!-- FOOTER -->
+  <footer id="contact">
+    <span class="footer-logo">Cide <span>Lankideak</span></span>
+    <img src="https://www.ela.eus/eu/irudiak/logo_footer.gif/@@images/image"
+         alt="ELA Sindikatua"
+         style="height:32px;width:auto;display:block;opacity:0.75;">
+    <img src="https://www.lab.eus/wp-content/uploads/2025/01/labTxuri-01.png"
+         alt="LAB Sindikatua"
+         style="height:32px;width:auto;display:block;filter:brightness(0) invert(1);opacity:0.75;">
+    <span class="footer-copy">© 2026 · All rights reserved</span>
+  </footer>
+
+  <script src="nav.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
