@@ -544,6 +544,20 @@ footer {
 .avatar.energia { background: linear-gradient(135deg, #00C18A 0%, #007A58 100%); }
 .avatar.ids     { background: linear-gradient(135deg, #F07800 0%, #B85A00 100%); }
 
+/* Photo inside the avatar: the department gradient shows as the outer rim,
+   with a thin white gap. Initials stay underneath as a fallback. */
+.avatar-photo {
+  position: absolute;
+  inset: 4px;
+  width: calc(100% - 8px);
+  height: calc(100% - 8px);
+  border-radius: 50%;
+  border: 2px solid #fff;
+  object-fit: cover;
+  z-index: 2;
+  background: #fff;
+}
+
 .participant-name {
   font-size: 0.82rem;
   font-weight: 400;

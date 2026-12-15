@@ -36,15 +36,14 @@ const ASSIGNEES = [
   'Amaia Narbarte',
   'Iratxe Meatza',
   'Vanesa González Saldibar',
-  'Federica Santino',
   'Denis Sánchez Argoitia',
-  'Ana Martiarena Iriarte',
-  'Josu Manterola Matellanes',
   'Elena Iruin',
   'Marta Cazorla Soult',
   'Oihane Garrido',
   'Natalia Gutierrez Pérez de Eulate',
-  'Saioa Menta',
+  'Susan Sananes',
+  'Ander Larrañaga',
+  'Aitor Arbonies',
 ];
 
 const I18N = {
@@ -545,7 +544,17 @@ function openCardModal(id, presetStage) {
   $('#cardError').textContent = '';
   $('#fldCategory').value = c ? (c.category || 'general') : 'general';
   $('#fldStage').value    = c ? c.stage : (presetStage || STAGES[0].key);
-  $('#fldAssignee').value = c ? (c.assignee || '') : '';
+  // A card may still be assigned to someone no longer in ASSIGNEES:
+  // keep them selectable so saving the card doesn't silently unassign it.
+  const sel = $('#fldAssignee');
+  sel.querySelectorAll('option[data-former]').forEach(o => o.remove());
+  if (c && c.assignee && !ASSIGNEES.includes(c.assignee)) {
+    const o = document.createElement('option');
+    o.value = o.textContent = c.assignee;
+    o.dataset.former = '1';
+    sel.appendChild(o);
+  }
+  sel.value = c ? (c.assignee || '') : '';
   $('#fldPublic').checked = c ? (c.is_public !== false) : true;
   $('#fldDate').value     = c && c.date ? c.date : '';
   ['es','eu','en'].forEach(l => {
